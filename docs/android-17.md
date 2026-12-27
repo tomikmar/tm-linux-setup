@@ -36,11 +36,13 @@
 
 ### Connected devices
 
-  * [c] Connection preferences / Bluetooth / Device name
-  * [+] Connection preferences / NFC
-  * [r] Connection preferences / Google Cast / ... / Enable wireless display
-  * [r] Connection preferences / Printing / Default Print Service
-  * [r] Connection preferences / Quick Share
+  * Connection preferences
+    * [c] Bluetooth / Device name
+    * [+] NFC
+      * [+] Require device unlock
+    * [r] Google Cast / ... / Enable wireless display
+    * [r] Printing / Default Print Service
+    * [r] Quick Share
 
 
 
