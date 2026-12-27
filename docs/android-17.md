@@ -278,6 +278,6 @@
 ## Messaging app
 
   * [+] Settings / Advanced / SMS delivery reports
-
+  * [r] Account / Messages settings / General / RCS Chats
 
 
