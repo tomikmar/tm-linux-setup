@@ -1,5 +1,8 @@
 # Android 17
 
+  * Legend: [+] enable, [-] disable, [c] configure, [r] review, !!! important
+
+
 
 ## Disable/remove unused apps
 
@@ -53,7 +56,7 @@
   * Google Play Store
     * Remove "Permissions": Phone, SMS, ...
     * Advanced
-      * Modyfy system settings - Not allowed
+      * Modify system settings - Not allowed
       * Picture-in-picture - Not allowed
       * App usage data - Not allowed
   * Google Play services
@@ -64,6 +67,7 @@
     * [-] Default apps / Opening links / Instant apps
     * [c] Cloud media settings - none
     * [r] Special app access
+      * [r] Install unknown apps - F-Droid only
 
 
 
