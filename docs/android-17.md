@@ -79,7 +79,6 @@
     * [-] Notification organizer
   * Privacy
     * [r] Notifications read, reply & control
-    * [-] Notifications on lock screen / Show sensitive content
 
 
 
@@ -207,7 +206,7 @@
   * Privacy controls
     * !!! [r] Permission manager
     * Ads
-      * [-] Delete advertising ID
+      * Delete advertising ID
     * Health Connect
       * [-] Devices / Steps, Active calories burned, Distance
       * [+] Manage data / Auto-delete
