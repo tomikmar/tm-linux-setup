@@ -27,7 +27,7 @@
   * Private DNS
     * dns.quad9.net
   * Mobile network security
-    * Allow 2G
+    * [-] Allow 2G (if possible)
 
 
 
@@ -47,7 +47,7 @@
     * Remove "Permissions"
     * Advanced
       * Display over other apps - Not allowed
-      * Modyfy system settings - Not allowed
+      * Modify system settings - Not allowed
       * Alarms & reminders - Not allowed
       * App usage data - Not allowed
   * Google Play Store
@@ -98,7 +98,7 @@
 
 
 
-### Disaplay
+### Display
 
   * Lock screen
     * [-] Notifications on lock screen / Show sensitive content
@@ -108,7 +108,7 @@
   * Dark theme
   * Night Light / Schedule & Start time (22:30) & End time (06:00)
   * Refresh Rate -> 120Hz
-  * [c] Screen server
+  * [c] Screen saver
   * [+] Tap to wake
   * [+] Pick up to wake
   * [+] Pocket mode
@@ -142,7 +142,7 @@
   * Language & region
     * [r] Preferred Languages
     * Speech
-      * [c] Voidce input / ⚙ / Add a language
+      * [c] Voice input / ⚙ / Add a language
       * [c] On-device recognition / Add a language
       * [r] Text-to-speech output / Preferred engine / ⚙
         * [r] Install voice data
@@ -202,7 +202,7 @@
 
   * Privacy controls
     * !!! [r] Permission manager
-    * Adds
+    * Ads
       * [-] Delete advertising ID
     * Health Connect
       * [-] Devices / Steps, Active calories burned, Distance
@@ -218,7 +218,7 @@
     * [+] Unknown tracker alerts
     * [r] Device admin
     * [r] SIM lock
-    * [-] Trusted agnets / Extended Unlock
+    * [-] Trusted agents / Extended Unlock
 
 
 
@@ -243,7 +243,7 @@
 
 
 
-### Digital Wellbeing & patental controls
+### Digital Wellbeing & parental controls
 
   * [+] Screen time reminders
 
@@ -258,6 +258,7 @@
 ### Developer options
 
   * [-] Mobile data is always active
+  * [-] USB debugging
 
 
 
@@ -272,7 +273,6 @@
 ## Messaging app
 
   * [+] Settings / Advanced / SMS delivery reports
-  * [-] Developer options / USB debugging
 
 
 
